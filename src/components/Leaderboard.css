@@ -1,0 +1,109 @@
+.leaderboard {
+  background: var(--secondary);
+  border-bottom: 2px solid rgba(255, 64, 64, 0.2);
+}
+
+.leaderboard-table {
+  background: rgba(255, 64, 64, 0.05);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 64, 64, 0.2);
+  overflow: hidden;
+}
+
+.table-header {
+  display: grid;
+  grid-template-columns: 80px 1fr 200px;
+  gap: 20px;
+  padding: 20px;
+  background: rgba(255, 64, 64, 0.1);
+  border-bottom: 2px solid rgba(255, 64, 64, 0.3);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.9rem;
+}
+
+.table-row {
+  display: grid;
+  grid-template-columns: 80px 1fr 200px;
+  gap: 20px;
+  padding: 15px 20px;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 64, 64, 0.1);
+  transition: var(--transition);
+}
+
+.table-row:hover {
+  background: rgba(255, 64, 64, 0.1);
+}
+
+.table-row.top-1 {
+  background: linear-gradient(90deg, rgba(255, 215, 0, 0.1), transparent);
+  border-bottom: 1px solid rgba(255, 215, 0, 0.2);
+}
+
+.table-row.top-2 {
+  background: linear-gradient(90deg, rgba(192, 192, 192, 0.1), transparent);
+}
+
+.table-row.top-3 {
+  background: linear-gradient(90deg, rgba(205, 127, 50, 0.1), transparent);
+}
+
+.rank-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary), #FF6060);
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: var(--white);
+  box-shadow: 0 5px 15px rgba(255, 64, 64, 0.3);
+}
+
+.table-row.top-1 .rank-badge {
+  background: linear-gradient(135deg, var(--accent), #FFC700);
+  color: var(--dark);
+  box-shadow: 0 5px 15px rgba(255, 215, 0, 0.4);
+}
+
+.username {
+  font-weight: 600;
+  color: var(--white);
+}
+
+.amount {
+  font-weight: 700;
+  color: var(--accent);
+  font-size: 1.1rem;
+}
+
+.col-rank {
+  text-align: center;
+}
+
+.col-user {
+  font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+  .table-header,
+  .table-row {
+    grid-template-columns: 60px 1fr 120px;
+    gap: 10px;
+    padding: 12px;
+  }
+
+  .rank-badge {
+    width: 35px;
+    height: 35px;
+    font-size: 0.9rem;
+  }
+
+  .amount {
+    font-size: 0.9rem;
+  }
+}
